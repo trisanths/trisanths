@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 285" width="1200" height="285" role="img"><title>Host expert weights, GPU cache policy, one prefetch and measured decode throughput</title>
+<rect x="0.5" y="0.5" width="1199" height="284" fill="#ffffff" stroke="#e6e6e6" rx="14" />
+<text x="39" y="38" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="500" fill="#656565" text-anchor="start">1   Host</text>
+<text x="39" y="67" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="650" fill="#1a1a1a" text-anchor="start">Routed experts</text>
+<text x="39" y="257" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#656565" text-anchor="start">10,240 experts</text>
+<path d="M261 151H307m-9 -6l9 6 -9 6" stroke="#656565" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<rect x="39" y="96" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="57" y="96" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="75" y="96" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="93" y="96" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="111" y="96" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="129" y="96" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="147" y="96" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="165" y="96" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="183" y="96" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="201" y="96" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="219" y="96" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="39" y="114" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="57" y="114" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="75" y="114" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="93" y="114" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="111" y="114" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="129" y="114" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="147" y="114" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="165" y="114" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="183" y="114" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="201" y="114" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="219" y="114" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="39" y="132" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="57" y="132" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="75" y="132" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="93" y="132" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="111" y="132" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="129" y="132" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="147" y="132" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="165" y="132" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="183" y="132" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="201" y="132" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="219" y="132" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="39" y="150" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="57" y="150" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="75" y="150" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="93" y="150" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="111" y="150" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="129" y="150" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="147" y="150" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="165" y="150" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="183" y="150" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="201" y="150" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="219" y="150" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="39" y="168" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="57" y="168" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="75" y="168" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="93" y="168" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="111" y="168" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="129" y="168" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="147" y="168" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="165" y="168" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="183" y="168" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="201" y="168" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="219" y="168" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="39" y="186" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="57" y="186" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="75" y="186" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="93" y="186" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="111" y="186" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="129" y="186" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="147" y="186" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="165" y="186" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="183" y="186" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="201" y="186" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="219" y="186" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="39" y="204" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="57" y="204" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="75" y="204" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="93" y="204" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="111" y="204" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="129" y="204" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="147" y="204" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="165" y="204" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="183" y="204" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<rect x="201" y="204" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="219" y="204" width="14" height="14" fill="#91bafb" stroke="none" rx="3" />
+<text x="334" y="38" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="500" fill="#656565" text-anchor="start">2   GPU</text>
+<text x="334" y="67" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="650" fill="#1a1a1a" text-anchor="start">Cache slots</text>
+<text x="334" y="257" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#656565" text-anchor="start">2,048 slots</text>
+<path d="M556 151H602m-9 -6l9 6 -9 6" stroke="#656565" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<rect x="334" y="96" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="352" y="96" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="370" y="96" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="388" y="96" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="406" y="96" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="424" y="96" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="442" y="96" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="460" y="96" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="478" y="96" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="496" y="96" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="514" y="96" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="334" y="114" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="352" y="114" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="370" y="114" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="388" y="114" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="406" y="114" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="424" y="114" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="442" y="114" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="460" y="114" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="478" y="114" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="496" y="114" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="514" y="114" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="334" y="132" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="352" y="132" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="370" y="132" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="388" y="132" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="406" y="132" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="424" y="132" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="442" y="132" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="460" y="132" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="478" y="132" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="496" y="132" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="514" y="132" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="334" y="150" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="352" y="150" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="370" y="150" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="388" y="150" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="406" y="150" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="424" y="150" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="442" y="150" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="460" y="150" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="478" y="150" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="496" y="150" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="514" y="150" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="334" y="168" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="352" y="168" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="370" y="168" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="388" y="168" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="406" y="168" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="424" y="168" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="442" y="168" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="460" y="168" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="478" y="168" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="496" y="168" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="514" y="168" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="334" y="186" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="352" y="186" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="370" y="186" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="388" y="186" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="406" y="186" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="424" y="186" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="442" y="186" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="460" y="186" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="478" y="186" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="496" y="186" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="514" y="186" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="334" y="204" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="352" y="204" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="370" y="204" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="388" y="204" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="406" y="204" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="424" y="204" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<rect x="442" y="204" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="460" y="204" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="478" y="204" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="496" y="204" width="14" height="14" fill="#e6e8ec" stroke="none" rx="3" />
+<rect x="514" y="204" width="14" height="14" fill="#166df3" stroke="none" rx="3" />
+<text x="629" y="38" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="500" fill="#656565" text-anchor="start">3   Predict</text>
+<text x="629" y="67" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="650" fill="#1a1a1a" text-anchor="start">Next layer</text>
+<text x="629" y="257" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#656565" text-anchor="start">Prefetch one cache miss</text>
+<path d="M851 151H897m-9 -6l9 6 -9 6" stroke="#656565" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<rect x="629" y="103" width="27" height="27" fill="#eaf2ff" stroke="none" rx="4" />
+<rect x="663" y="103" width="27" height="27" fill="#eaf2ff" stroke="none" rx="4" />
+<rect x="697" y="103" width="27" height="27" fill="#166df3" stroke="none" rx="4" />
+<rect x="731" y="103" width="27" height="27" fill="#eaf2ff" stroke="none" rx="4" />
+<rect x="765" y="103" width="27" height="27" fill="#eaf2ff" stroke="none" rx="4" />
+<rect x="799" y="103" width="27" height="27" fill="#eaf2ff" stroke="none" rx="4" />
+<rect x="629" y="137" width="27" height="27" fill="#eaf2ff" stroke="none" rx="4" />
+<rect x="663" y="137" width="27" height="27" fill="#eaf2ff" stroke="none" rx="4" />
+<rect x="697" y="137" width="27" height="27" fill="#eaf2ff" stroke="none" rx="4" />
+<rect x="731" y="137" width="27" height="27" fill="#eaf2ff" stroke="none" rx="4" />
+<rect x="765" y="137" width="27" height="27" fill="#eaf2ff" stroke="none" rx="4" />
+<rect x="799" y="137" width="27" height="27" fill="#eaf2ff" stroke="none" rx="4" />
+<path d="M710 133v51m-6 -7 6 7 6 -7" stroke="#166df3" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<rect x="629" y="191" width="207" height="40" fill="#eaf2ff" stroke="#166df3" rx="8" />
+<text x="732.5" y="217" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="550" fill="#166df3" text-anchor="middle">Copy one expert</text>
+<text x="924" y="38" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="500" fill="#656565" text-anchor="start">4   Measure</text>
+<text x="924" y="67" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="650" fill="#1a1a1a" text-anchor="start">Mean tokens/s</text>
+<text x="924" y="257" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#656565" text-anchor="start">12 prompts · A10G</text>
+<text x="924" y="111" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#656565" text-anchor="start">LRU</text>
+<rect x="924" y="125" width="148" height="13" fill="#e6e8ec" stroke="none" rx="6" />
+<rect x="924" y="125" width="102.41600000000001" height="13" fill="#9a9da2" stroke="none" rx="6" />
+<text x="1085" y="137" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#1a1a1a" text-anchor="start">31.14</text>
+<text x="924" y="175" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#656565" text-anchor="start">Two-window predictor</text>
+<rect x="924" y="189" width="148" height="13" fill="#e6e8ec" stroke="none" rx="6" />
+<rect x="924" y="189" width="140.6" height="13" fill="#166df3" stroke="none" rx="6" />
+<text x="1085" y="201" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#1a1a1a" text-anchor="start">42.75</text>
+</svg>

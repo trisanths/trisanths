@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/banner-dark.png">
+  <img src="img/banner-light.png" width="100%" alt="MoE inference. A GPU cache holds 2,048 of 10,240 routed experts.">
+</picture>
+
 # What changed between 31.14 and 42.75 tokens/s?
 
 I had 2,048 GPU cache slots for 10,240 routed experts. The biggest jump in this experiment came from starting one expert copy early. That took mean decode from 33.17 to 38.76 tokens/s. Adding a second prediction window at the end bought another 0.27 tokens/s on average.
@@ -5,6 +10,11 @@ I had 2,048 GPU cache slots for 10,240 routed experts. The biggest jump in this 
 [How the cache works](https://trisanth.com/blog/freetoken) · [Interactive replay](https://trisanth.com/blog/freetoken#replay) · [Experiment code](https://github.com/trisanths/FreeToken/tree/2ebafa6c64f91b0a5a70bd6f97ff0183678be8fc)
 
 ## The original A10G experiment
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/cache-flow-dark.svg">
+  <img src="img/cache-flow.svg" width="100%" alt="Weight placement, eviction and one early expert copy. With the predictor, mean decode rose from 31.14 to 42.75 tokens per second.">
+</picture>
 
 Qwen3.6-35B-A3B-FP8 on one 24 GB NVIDIA A10G, batch size 1, greedy decoding. Each row below averages the same 12 prompts, with equal weight per prompt. The percentage compares each mean with the LRU mean.
 

@@ -42,29 +42,25 @@ def draw(mobile, dark):
     ratio = max(fp16) / min(fp16)
     low = min(float(r["forced"]) for r in wording)
     high = max(float(r["forced"]) for r in wording)
-    bg, ink, muted, grid, gray, faint, blue, green, red = (
+    bg, ink, muted, grid, gray, faint, accent = (
         (
-            "#151b23",
-            "#f0f6fc",
-            "#a8b5c4",
-            "#33404d",
-            "#92a2b4",
-            "#384756",
-            "#79b8ff",
-            "#58ceba",
-            "#f69a72",
+            "#242424",
+            "#eeeeee",
+            "#bbbbbb",
+            "#444444",
+            "#aaaaaa",
+            "#414851",
+            "#459cff",
         )
         if dark
         else (
-            "#f6f8fa",
-            "#1c242c",
-            "#505e6c",
-            "#d9e0e7",
-            "#68798d",
-            "#d3dce5",
-            "#1164b3",
-            "#007467",
-            "#b64a21",
+            "#ffffff",
+            "#1a1a1a",
+            "#595959",
+            "#dfdfdf",
+            "#757575",
+            "#e4e9ef",
+            "#166df3",
         )
     )
     width, height = (352, 336) if mobile else (816, 205)
@@ -138,12 +134,12 @@ def draw(mobile, dark):
     for i, (a, b) in enumerate(prompts):
         x = 33 + i * 17.25
         ya, yb = (55 - a) * 2.4, (55 - b) * 2.4
-        line(x, ya, x, yb, blue, 1.8)
+        line(x, ya, x, yb, accent, 1.8)
         dot(x, ya, 2.8, gray, True)
-        dot(x, yb, 2.8, blue)
+        dot(x, yb, 2.8, accent)
     dot(5, 94, 3, gray, True)
     label(14, 98, "LRU", "start")
-    dot(65, 94, 3, blue)
+    dot(65, 94, 3, accent)
     label(74, 98, "new cache", "start")
     label(232, 98, "tokens/s", "end")
     end()
@@ -157,9 +153,9 @@ def draw(mobile, dark):
         label(x, 94, ("K=" if i == 0 else "") + f"{int(r['k']) // 1024}k")
     pts = [(34 + i * 46.5, 72 - v * 9) for i, v in enumerate(fp16)]
     for a, b in zip(pts, pts[1:]):
-        line(*a, *b, green, 2.3)
+        line(*a, *b, accent, 2.3)
     for x, y in pts:
-        dot(x, y, 3, green)
+        dot(x, y, 3, accent)
     end()
     panel(2, "RULE ACCURACY", f"{high:.0%} → {low:.1%}", "same rule,|new wording")
     for i, r in enumerate(wording):
@@ -167,14 +163,14 @@ def draw(mobile, dark):
         label(0, y + 10, r["wording"], "start")
         add(f'<rect x="68" y="{y}" width="164" height="11" fill="{faint}"/>')
         add(
-            f'<rect x="68" y="{y}" width="{164 * float(r["forced"]):.2f}" height="11" fill="{red}"/>'
+            f'<rect x="68" y="{y}" width="{164 * float(r["forced"]):.2f}" height="11" fill="{accent}"/>'
         )
         size = 164 * float(r["none"])
         add(
             f'<rect x="{232 - size:.2f}" y="{y}" width="{size:.2f}" height="11" fill="{gray}"/>'
         )
     for x, color, word in (
-        (0, red, "correct"),
+        (0, accent, "correct"),
         (70, faint, "other"),
         (135, gray, "no choice"),
     ):
