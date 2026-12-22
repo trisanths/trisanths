@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 336" width="352" height="336" font-family="Arial,Helvetica,sans-serif">
+<title>Decode, matrix multiplication and rule transfer. See the accompanying tables for data.</title>
+<rect width="352" height="336" rx="8" fill="#f6f8fa"/>
+<g transform="translate(14,0)">
+<text x="0.0" y="25.0" font-size="12" fill="#505e6c" text-anchor="start" font-weight="600" letter-spacing="1.1">QWEN  /  A10G</text>
+<text x="0.0" y="56.0" font-size="25" fill="#1c242c" text-anchor="start" font-weight="400" font-family="Georgia,Times New Roman,serif">+37.3%</text>
+<text x="0.0" y="78.0" font-size="12" fill="#505e6c" text-anchor="start" font-weight="400" >mean decode speed</text>
+<text x="0.0" y="93.0" font-size="12" fill="#505e6c" text-anchor="start" font-weight="400" >over 12 prompts</text>
+<g transform="translate(151,17) scale(.73)">
+<path d="M24.00 72.00L232.00 72.00" fill="none" stroke="#d9e0e7" stroke-width="1" />
+<text x="17.0" y="76.0" font-size="14" fill="#505e6c" text-anchor="end" font-weight="400" >25</text>
+<path d="M24.00 36.00L232.00 36.00" fill="none" stroke="#d9e0e7" stroke-width="1" />
+<text x="17.0" y="40.0" font-size="14" fill="#505e6c" text-anchor="end" font-weight="400" >40</text>
+<path d="M24.00 0.00L232.00 0.00" fill="none" stroke="#d9e0e7" stroke-width="1" />
+<text x="17.0" y="4.0" font-size="14" fill="#505e6c" text-anchor="end" font-weight="400" >55</text>
+<path d="M33.00 65.78L33.00 38.52" fill="none" stroke="#1164b3" stroke-width="1.8" />
+<circle cx="33.00" cy="65.78" r="2.8" fill="#f6f8fa" stroke="#68798d" stroke-width="1.5"/>
+<circle cx="33.00" cy="38.52" r="2.8" fill="#1164b3" stroke="#1164b3" stroke-width="1.5"/>
+<path d="M50.25 61.85L50.25 37.58" fill="none" stroke="#1164b3" stroke-width="1.8" />
+<circle cx="50.25" cy="61.85" r="2.8" fill="#f6f8fa" stroke="#68798d" stroke-width="1.5"/>
+<circle cx="50.25" cy="37.58" r="2.8" fill="#1164b3" stroke="#1164b3" stroke-width="1.5"/>
+<path d="M67.50 61.49L67.50 36.38" fill="none" stroke="#1164b3" stroke-width="1.8" />
+<circle cx="67.50" cy="61.49" r="2.8" fill="#f6f8fa" stroke="#68798d" stroke-width="1.5"/>
+<circle cx="67.50" cy="36.38" r="2.8" fill="#1164b3" stroke="#1164b3" stroke-width="1.5"/>
+<path d="M84.75 61.13L84.75 35.30" fill="none" stroke="#1164b3" stroke-width="1.8" />
+<circle cx="84.75" cy="61.13" r="2.8" fill="#f6f8fa" stroke="#68798d" stroke-width="1.5"/>
+<circle cx="84.75" cy="35.30" r="2.8" fill="#1164b3" stroke="#1164b3" stroke-width="1.5"/>
+<path d="M102.00 60.98L102.00 36.34" fill="none" stroke="#1164b3" stroke-width="1.8" />
+<circle cx="102.00" cy="60.98" r="2.8" fill="#f6f8fa" stroke="#68798d" stroke-width="1.5"/>
+<circle cx="102.00" cy="36.34" r="2.8" fill="#1164b3" stroke="#1164b3" stroke-width="1.5"/>
+<path d="M119.25 60.65L119.25 35.23" fill="none" stroke="#1164b3" stroke-width="1.8" />
+<circle cx="119.25" cy="60.65" r="2.8" fill="#f6f8fa" stroke="#68798d" stroke-width="1.5"/>
+<circle cx="119.25" cy="35.23" r="2.8" fill="#1164b3" stroke="#1164b3" stroke-width="1.5"/>
+<path d="M136.50 60.31L136.50 29.69" fill="none" stroke="#1164b3" stroke-width="1.8" />
+<circle cx="136.50" cy="60.31" r="2.8" fill="#f6f8fa" stroke="#68798d" stroke-width="1.5"/>
+<circle cx="136.50" cy="29.69" r="2.8" fill="#1164b3" stroke="#1164b3" stroke-width="1.5"/>
+<path d="M153.75 59.93L153.75 32.38" fill="none" stroke="#1164b3" stroke-width="1.8" />
+<circle cx="153.75" cy="59.93" r="2.8" fill="#f6f8fa" stroke="#68798d" stroke-width="1.5"/>
+<circle cx="153.75" cy="32.38" r="2.8" fill="#1164b3" stroke="#1164b3" stroke-width="1.5"/>
+<path d="M171.00 56.04L171.00 28.39" fill="none" stroke="#1164b3" stroke-width="1.8" />
+<circle cx="171.00" cy="56.04" r="2.8" fill="#f6f8fa" stroke="#68798d" stroke-width="1.5"/>
+<circle cx="171.00" cy="28.39" r="2.8" fill="#1164b3" stroke="#1164b3" stroke-width="1.5"/>
+<path d="M188.25 50.47L188.25 18.82" fill="none" stroke="#1164b3" stroke-width="1.8" />
+<circle cx="188.25" cy="50.47" r="2.8" fill="#f6f8fa" stroke="#68798d" stroke-width="1.5"/>
+<circle cx="188.25" cy="18.82" r="2.8" fill="#1164b3" stroke="#1164b3" stroke-width="1.5"/>
+<path d="M205.50 50.14L205.50 18.55" fill="none" stroke="#1164b3" stroke-width="1.8" />
+<circle cx="205.50" cy="50.14" r="2.8" fill="#f6f8fa" stroke="#68798d" stroke-width="1.5"/>
+<circle cx="205.50" cy="18.55" r="2.8" fill="#1164b3" stroke="#1164b3" stroke-width="1.5"/>
+<path d="M222.75 38.47L222.75 5.54" fill="none" stroke="#1164b3" stroke-width="1.8" />
+<circle cx="222.75" cy="38.47" r="2.8" fill="#f6f8fa" stroke="#68798d" stroke-width="1.5"/>
+<circle cx="222.75" cy="5.54" r="2.8" fill="#1164b3" stroke="#1164b3" stroke-width="1.5"/>
+<circle cx="5.00" cy="94.00" r="3" fill="#f6f8fa" stroke="#68798d" stroke-width="1.5"/>
+<text x="14.0" y="98.0" font-size="14" fill="#505e6c" text-anchor="start" font-weight="400" >LRU</text>
+<circle cx="65.00" cy="94.00" r="3" fill="#1164b3" stroke="#1164b3" stroke-width="1.5"/>
+<text x="74.0" y="98.0" font-size="14" fill="#505e6c" text-anchor="start" font-weight="400" >new cache</text>
+<text x="232.0" y="98.0" font-size="14" fill="#505e6c" text-anchor="end" font-weight="400" >tokens/s</text>
+</g></g>
+<path d="M14.00 112.00L338.00 112.00" fill="none" stroke="#d9e0e7" stroke-width="1" />
+<g transform="translate(14,112)">
+<text x="0.0" y="25.0" font-size="12" fill="#505e6c" text-anchor="start" font-weight="600" letter-spacing="1.1">ANE  /  M2 PRO</text>
+<text x="0.0" y="56.0" font-size="25" fill="#1c242c" text-anchor="start" font-weight="400" font-family="Georgia,Times New Roman,serif">4.4×</text>
+<text x="0.0" y="78.0" font-size="12" fill="#505e6c" text-anchor="start" font-weight="400" >FP16 matmul</text>
+<text x="0.0" y="93.0" font-size="12" fill="#505e6c" text-anchor="start" font-weight="400" >in TFLOPS</text>
+<g transform="translate(151,17) scale(.73)">
+<path d="M21.00 72.00L231.00 72.00" fill="none" stroke="#d9e0e7" stroke-width="1" />
+<text x="13.0" y="76.0" font-size="14" fill="#505e6c" text-anchor="end" font-weight="400" >0</text>
+<path d="M21.00 36.00L231.00 36.00" fill="none" stroke="#d9e0e7" stroke-width="1" />
+<text x="13.0" y="40.0" font-size="14" fill="#505e6c" text-anchor="end" font-weight="400" >4</text>
+<path d="M21.00 0.00L231.00 0.00" fill="none" stroke="#d9e0e7" stroke-width="1" />
+<text x="13.0" y="4.0" font-size="14" fill="#505e6c" text-anchor="end" font-weight="400" >8</text>
+<text x="34.0" y="94.0" font-size="14" fill="#505e6c" text-anchor="middle" font-weight="400" >K=1k</text>
+<text x="80.5" y="94.0" font-size="14" fill="#505e6c" text-anchor="middle" font-weight="400" >2k</text>
+<text x="127.0" y="94.0" font-size="14" fill="#505e6c" text-anchor="middle" font-weight="400" >4k</text>
+<text x="173.5" y="94.0" font-size="14" fill="#505e6c" text-anchor="middle" font-weight="400" >8k</text>
+<text x="220.0" y="94.0" font-size="14" fill="#505e6c" text-anchor="middle" font-weight="400" >16k</text>
+<path d="M34.00 26.19L80.50 3.24" fill="none" stroke="#007467" stroke-width="2.3" />
+<path d="M80.50 3.24L127.00 20.52" fill="none" stroke="#007467" stroke-width="2.3" />
+<path d="M127.00 20.52L173.50 42.66" fill="none" stroke="#007467" stroke-width="2.3" />
+<path d="M173.50 42.66L220.00 56.43" fill="none" stroke="#007467" stroke-width="2.3" />
+<circle cx="34.00" cy="26.19" r="3" fill="#007467" stroke="#007467" stroke-width="1.5"/>
+<circle cx="80.50" cy="3.24" r="3" fill="#007467" stroke="#007467" stroke-width="1.5"/>
+<circle cx="127.00" cy="20.52" r="3" fill="#007467" stroke="#007467" stroke-width="1.5"/>
+<circle cx="173.50" cy="42.66" r="3" fill="#007467" stroke="#007467" stroke-width="1.5"/>
+<circle cx="220.00" cy="56.43" r="3" fill="#007467" stroke="#007467" stroke-width="1.5"/>
+</g></g>
+<path d="M14.00 224.00L338.00 224.00" fill="none" stroke="#d9e0e7" stroke-width="1" />
+<g transform="translate(14,224)">
+<text x="0.0" y="25.0" font-size="12" fill="#505e6c" text-anchor="start" font-weight="600" letter-spacing="1.1">RULE ACCURACY</text>
+<text x="0.0" y="56.0" font-size="25" fill="#1c242c" text-anchor="start" font-weight="400" font-family="Georgia,Times New Roman,serif">97% → 1.5%</text>
+<text x="0.0" y="78.0" font-size="12" fill="#505e6c" text-anchor="start" font-weight="400" >same rule,</text>
+<text x="0.0" y="93.0" font-size="12" fill="#505e6c" text-anchor="start" font-weight="400" >new wording</text>
+<g transform="translate(151,17) scale(.73)">
+<text x="0.0" y="10.0" font-size="14" fill="#505e6c" text-anchor="start" font-weight="400" >native</text>
+<rect x="68" y="0" width="164" height="11" fill="#d3dce5"/>
+<rect x="68" y="0" width="159.08" height="11" fill="#b64a21"/>
+<rect x="229.54" y="0" width="2.46" height="11" fill="#68798d"/>
+<text x="0.0" y="31.0" font-size="14" fill="#505e6c" text-anchor="start" font-weight="400" >personnel</text>
+<rect x="68" y="21" width="164" height="11" fill="#d3dce5"/>
+<rect x="68" y="21" width="7.38" height="11" fill="#b64a21"/>
+<rect x="85.38" y="21" width="146.62" height="11" fill="#68798d"/>
+<text x="0.0" y="52.0" font-size="14" fill="#505e6c" text-anchor="start" font-weight="400" >abstract</text>
+<rect x="68" y="42" width="164" height="11" fill="#d3dce5"/>
+<rect x="68" y="42" width="7.38" height="11" fill="#b64a21"/>
+<rect x="125.07" y="42" width="106.93" height="11" fill="#68798d"/>
+<text x="0.0" y="73.0" font-size="14" fill="#505e6c" text-anchor="start" font-weight="400" >inventory</text>
+<rect x="68" y="63" width="164" height="11" fill="#d3dce5"/>
+<rect x="68" y="63" width="2.46" height="11" fill="#b64a21"/>
+<rect x="78.00" y="63" width="154.00" height="11" fill="#68798d"/>
+<rect x="0" y="89" width="9" height="9" fill="#b64a21"/>
+<text x="14.0" y="98.0" font-size="14" fill="#505e6c" text-anchor="start" font-weight="400" >correct</text>
+<rect x="70" y="89" width="9" height="9" fill="#d3dce5"/>
+<text x="84.0" y="98.0" font-size="14" fill="#505e6c" text-anchor="start" font-weight="400" >other</text>
+<rect x="135" y="89" width="9" height="9" fill="#68798d"/>
+<text x="149.0" y="98.0" font-size="14" fill="#505e6c" text-anchor="start" font-weight="400" >no choice</text>
+</g></g>
+</svg>
